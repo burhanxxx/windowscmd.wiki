@@ -20,3 +20,9 @@ List down text file containing a text within a folder using cmd.
    
   `dir /s /b /o:gn > list.txt`
 
+
+Possible related
+
+https://stackoverflow.com/questions/15885132/file-folder-chooser-dialog-from-a-windows-batch-script
+
+
