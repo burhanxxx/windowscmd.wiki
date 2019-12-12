@@ -2,9 +2,9 @@
 
 ### Issue 1: 
 
-list down text file containing a text within a folder using cmd.
+List down text file containing a text within a folder using cmd.
 
-* list down files in a directory -
+* List down files in a directory -
    
     `dir /s /b /o:gn`
  
@@ -12,4 +12,7 @@ list down text file containing a text within a folder using cmd.
 
     `dir /?`
 
+* Save the files listed in a directory in a text file name `list.txt`
+   
+    `dir /s /b /o:gn > list.txt`
 
