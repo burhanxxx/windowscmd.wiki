@@ -12,6 +12,9 @@ List down text file containing a text within a folder using cmd.
 
     `dir /?`
 
+   Source link: 
+   https://stackoverflow.com/questions/15214486/command-to-list-all-files-in-a-folder-as-well-as-sub-folders-in-windows
+
 * Save the files listed in a directory in a text file name `list.txt`
    
     `dir /s /b /o:gn > list.txt`
