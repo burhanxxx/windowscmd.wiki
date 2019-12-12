@@ -7,6 +7,8 @@ List down text file containing a text within a folder using cmd.
 * List down files in a directory -
    
   `dir /s /b /o:gn`
+
+  `dir /b /a-d`
  
   Get help if need to know in details command available for `dir`
 
