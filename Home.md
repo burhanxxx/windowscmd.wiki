@@ -9,6 +9,8 @@ List down text file containing a text within a folder using cmd.
   `dir /s /b /o:gn`
 
   `dir /b /a-d`
+
+  `dir /s /b /a:d`
  
   Get help if need to know in details command available for `dir`
 
